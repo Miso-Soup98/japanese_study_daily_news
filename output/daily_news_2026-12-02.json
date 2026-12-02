@@ -1,0 +1,522 @@
+[
+  {
+    "category": "新闻",
+    "title": "NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定",
+    "source": "NHK",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15Mkt1SVZxLTBFWmtWQmpSalRlQUpRZ2tqclY3SzZxUzE5MG9zQnZ0MmRWaXdKTmQ0dXUxelU0N0N6SGJhVlkxWUdjb0ZkWWt1am9aSUtMYjVvb1Q3MGpxM2M1bUJVZENDZmlHNV81ejBqQUp0QTBr?oc=5",
+    "published": "2026-12-02 17:47",
+    "japanese_summary": "NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定 NHK",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15Mkt1SVZxLTBFWmtWQmpSalRlQUpRZ2tqclY3SzZxUzE5MG9zQnZ0MmRWaXdKTmQ0dXUxelU0N0N6SGJhVlkxWUdjb0ZkWWt1am9aSUtMYjVvb1Q3MGpxM2M1bUJVZENDZmlHNV81ejBqQUp0QTBr?oc=5",
+    "chinese_title": "NHK特别节目《超级AI社会》野田洋二郎、黑木春出演",
+    "chinese_summary": "NHK特别“超级AI社会”野田洋二郎和黑木春亮相NHK",
+    "detailed_japanese": "NHKは「NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "NHK 报道称，“野田洋二郎和黑木春将出现在 NHK 特别节目《超级人工智能社会》中。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "スペシャル-special",
+        "reading": "すぺしゃる",
+        "meaning": "特别特别",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「スペシャル-specialの＋名词」构成修饰关系。",
+        "example": "NHKは「NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "NHKは「NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "詳細",
+        "reading": "しょうさい",
+        "meaning": "细节",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「詳細の＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 66.94313809791666
+  },
+  {
+    "category": "政治",
+    "title": "インド下院、議席拡大法案を可決 モディ首相に政治的勝利",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UekRCNFRBVC1yVGF3cGNJdlgtTzJZdHFibkZYZDM4VWkwQWE5Nm5xUnZidkJmM1k1ajF0NFVOUkh5VWc3TmRCUmN5dXZVelJMOXlhSWFuR0tjdTBsUzYxU0tva19iRWNJRm5yaVB4Sjl0Y0pnRHk3WTducw?oc=5",
+    "published": "2026-12-02 14:04",
+    "japanese_summary": "インド下院、議席拡大法案を可決 モディ首相に政治的勝利 Reuters",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UekRCNFRBVC1yVGF3cGNJdlgtTzJZdHFibkZYZDM4VWkwQWE5Nm5xUnZidkJmM1k1ajF0NFVOUkh5VWc3TmRCUmN5dXZVelJMOXlhSWFuR0tjdTBsUzYxU0tva19iRWNJRm5yaVB4Sjl0Y0pnRHk3WTducw?oc=5",
+    "chinese_title": "印度下议院通过扩大席位法案，莫迪总理取得政治胜利",
+    "chinese_summary": "印度下议院通过议会扩张法案，莫迪总理取得政治胜利 路透",
+    "detailed_japanese": "Reutersは「インド下院、議席拡大法案を可決 モディ首相に政治的勝利」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "路透社报道称，“印度众议院通过席位扩张法案，莫迪总理获得政治胜利。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "インド-India",
+        "reading": "いんど",
+        "meaning": "印度-印度",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「インド-Indiaの＋名词」构成修饰关系。",
+        "example": "Reutersは「インド下院、議席拡大法案を可決 モディ首相に政治的勝利」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "Reutersは「インド下院、議席拡大法案を可決 モディ首相に政治的勝利」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "首相",
+        "reading": "しゅしょう",
+        "meaning": "总理",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「首相の＋名词」构成修饰关系。",
+        "example": "Reutersは「インド下院、議席拡大法案を可決 モディ首相に政治的勝利」と報じました。"
+      }
+    ],
+    "grammar": [],
+    "score": 60.08480476458333
+  },
+  {
+    "category": "经济",
+    "title": "日経平均株価が5日続伸 終値は276円高の6万0632円",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WZXZId1RTRldxSTlGSDNXX3puQjE0bHFJS0lEeDlyTkNWcE5QaGE2UTJnV0ptb3FQUGdManAzLXpuVWswa1paS0lrcnBGcUNrYjZqTTdwQ2FIMEFYVHpUdmFjWHIwQ0w1RDNNeQ?oc=5",
+    "published": "2026-12-02 09:05",
+    "japanese_summary": "日経平均株価が5日続伸 終値は276円高の6万0632円 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WZXZId1RTRldxSTlGSDNXX3puQjE0bHFJS0lEeDlyTkNWcE5QaGE2UTJnV0ptb3FQUGdManAzLXpuVWswa1paS0lrcnBGcUNrYjZqTTdwQ2FIMEFYVHpUdmFjWHIwQ0w1RDNNeQ?oc=5",
+    "chinese_title": "日经平均指数连续5天上涨，收盘价上涨276日元至60,632日元",
+    "chinese_summary": "日经指数连续第五天上涨 收盘价上涨276日元至60,632日元 日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「日経平均株価が5日続伸 終値は276円高の6万0632円」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“日经平均股价连续 5 天上涨，收盘价上涨 276 日元，至 60,632 日元。”由于我们无法从原始文章中检索到足够的文字，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "円-助数詞",
+        "reading": "えん",
+        "meaning": "圆对应",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「円-助数詞の＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「日経平均株価が5日続伸 終値は276円高の6万0632円」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "終わり値",
+        "reading": "おわりね",
+        "meaning": "最终值",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「終わり値の＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「日経平均株価が5日続伸 終値は276円高の6万0632円」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「日経平均株価が5日続伸 終値は276円高の6万0632円」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 64.59313809791666
+  },
+  {
+    "category": "娱乐",
+    "title": "オリコンニュース：NHKドラマ10『会社員』最終回に“大物俳優”登場にネット仰天「なんと贅沢な」…「シレッと小栗旬??」",
+    "source": "毎日新聞",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqLWswX0NWR1ZpX0NLUGZVa2U0UFlvLU5CV0VMZlp5U2MwUG1JMHBWQUtuRy02YlpxcTI5MmpXem9KdTYyT09nLURMUk9kZDVILTZuWGJUdXR0UVJxZXVOT1dVOTR0VkVa?oc=5",
+    "published": "2026-12-02 19:35",
+    "japanese_summary": "オリコンニュース：NHKドラマ10『会社員』最終回に“大物俳優”登場にネット仰天「なんと贅沢な」…「シレッと小栗旬??」 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqLWswX0NWR1ZpX0NLUGZVa2U0UFlvLU5CV0VMZlp5U2MwUG1JMHBWQUtuRy02YlpxcTI5MmpXem9KdTYyT09nLURMUk9kZDVILTZuWGJUdXR0UVJxZXVOT1dVOTR0VkVa?oc=5",
+    "chinese_title": "Oricon新闻：NHK电视剧10号《办公室职员》最后一集中出现“大牌演员”，震惊网络“好奢侈啊”……“知列和小栗旬？？”",
+    "chinese_summary": "Oricon新闻：NHK电视剧10号《办公室职员》最后一集出现“大牌演员”，震惊网络：“好奢侈啊”……“小栗旬知列？？”每日新闻",
+    "detailed_japanese": "毎日新聞は「オリコンニュース：NHKドラマ10『会社員』最終回に“大物俳優”登場にネット仰天「なんと贅沢な」…「シレッと小栗旬??」」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "《每日新闻》报道称，“Oricon新闻：NHK连续剧10号《上班族》最后一集中出现一位‘大牌演员’，震惊了整个互联网。‘多么奢侈啊’……‘Shiret和小栗旬？’”由于我们无法从原始文章中检索到足够的文字，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "ニュース-news",
+        "reading": "にゅーす",
+        "meaning": "新闻新闻",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ニュース-newsの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：NHKドラマ10『会社員』最終回に“大物俳優”登場にネット仰天「なんと贅沢な」…「シレッと小栗旬??」」と報じ"
+      },
+      {
+        "word": "ドラマ-drama",
+        "reading": "どらま",
+        "meaning": "戏剧",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ドラマ-dramaの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：NHKドラマ10『会社員』最終回に“大物俳優”登場にネット仰天「なんと贅沢な」…「シレッと小栗旬??」」と報じ"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "ネット-net",
+        "reading": "ねっと",
+        "meaning": "网-网",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ネット-netの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：NHKドラマ10『会社員』最終回に“大物俳優”登場にネット仰天「なんと贅沢な」…「シレッと小栗旬??」」と報じ"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "毎日新聞は「オリコンニュース：NHKドラマ10『会社員』最終回に“大物俳優”登場にネット仰天「なんと贅沢な」…「シレッと小栗旬??」」と報じ"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 60.843138097916665
+  },
+  {
+    "category": "体育",
+    "title": "FIFA U17ワールドカップ2026カタール｜結果速報・日本代表・順位・成績一覧",
+    "source": "Olympics",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92c2ZvLWRhWTdGZXAtaVlwZ092ZjBGdVpGeGNrS2w3UDdhWVJkTTM3QUdqQzlOaXRKSFNsNVhFV0o2bUtMc1kzSWFPWExsOG93Rmp0VlloWHE3LWJuZzI1dXNqakpWcXVZaTZnQV9CUDVaMVM5SEdiTkN3?oc=5",
+    "published": "2026-12-02 13:30",
+    "japanese_summary": "FIFA U17ワールドカップ2026カタール｜結果速報・日本代表・順位・成績一覧 Olympics",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92c2ZvLWRhWTdGZXAtaVlwZ092ZjBGdVpGeGNrS2w3UDdhWVJkTTM3QUdqQzlOaXRKSFNsNVhFV0o2bUtMc1kzSWFPWExsOG93Rmp0VlloWHE3LWJuZzI1dXNqakpWcXVZaTZnQV9CUDVaMVM5SEdiTkN3?oc=5",
+    "chinese_title": "2026年卡塔尔U17世界杯｜赛果、日本国家队、排名、成绩表",
+    "chinese_summary": "FIFA U17世界杯2026卡塔尔｜成绩、日本国家队、排名、成绩表 奥运会",
+    "detailed_japanese": "Olympicsは「FIFA U17ワールドカップ2026カタール｜結果速報・日本代表・順位・成績一覧」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "奥运会报道，“国际足联U17世界杯2026卡塔尔|最新成绩、日本代表、排名和成绩单”。请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "ワールド-world",
+        "reading": "わーるど",
+        "meaning": "世界-世界",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ワールド-worldの＋名词」构成修饰关系。",
+        "example": "Olympicsは「FIFA U17ワールドカップ2026カタール｜結果速報・日本代表・順位・成績一覧」と報じました。"
+      },
+      {
+        "word": "カタール-Qatar",
+        "reading": "かたーる",
+        "meaning": "卡塔尔",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「カタール-Qatarの＋名词」构成修饰关系。",
+        "example": "Olympicsは「FIFA U17ワールドカップ2026カタール｜結果速報・日本代表・順位・成績一覧」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "カップ-cup",
+        "reading": "かっぷ",
+        "meaning": "杯杯",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「カップ-cupの＋名词」构成修饰关系。",
+        "example": "Olympicsは「FIFA U17ワールドカップ2026カタール｜結果速報・日本代表・順位・成績一覧」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "Olympicsは「FIFA U17ワールドカップ2026カタール｜結果速報・日本代表・順位・成績一覧」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 51.80147143125
+  },
+  {
+    "category": "社会",
+    "title": "NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定",
+    "source": "NHK",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15Mkt1SVZxLTBFWmtWQmpSalRlQUpRZ2tqclY3SzZxUzE5MG9zQnZ0MmRWaXdKTmQ0dXUxelU0N0N6SGJhVlkxWUdjb0ZkWWt1am9aSUtMYjVvb1Q3MGpxM2M1bUJVZENDZmlHNV81ejBqQUp0QTBr?oc=5",
+    "published": "2026-12-02 17:47",
+    "japanese_summary": "NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定 NHK",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15Mkt1SVZxLTBFWmtWQmpSalRlQUpRZ2tqclY3SzZxUzE5MG9zQnZ0MmRWaXdKTmQ0dXUxelU0N0N6SGJhVlkxWUdjb0ZkWWt1am9aSUtMYjVvb1Q3MGpxM2M1bUJVZENDZmlHNV81ejBqQUp0QTBr?oc=5",
+    "chinese_title": "NHK特别节目《超级AI社会》野田洋二郎、黑木春出演",
+    "chinese_summary": "NHK特别“超级AI社会”野田洋二郎和黑木春亮相NHK",
+    "detailed_japanese": "NHKは「NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "NHK 报道称，“野田洋二郎和黑木春将出现在 NHK 特别节目《超级人工智能社会》中。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "スペシャル-special",
+        "reading": "すぺしゃる",
+        "meaning": "特别特别",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「スペシャル-specialの＋名词」构成修饰关系。",
+        "example": "NHKは「NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "NHKは「NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "詳細",
+        "reading": "しょうさい",
+        "meaning": "细节",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「詳細の＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 59.943138097916666
+  },
+  {
+    "category": "数码科技",
+    "title": "NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定",
+    "source": "NHK",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15Mkt1SVZxLTBFWmtWQmpSalRlQUpRZ2tqclY3SzZxUzE5MG9zQnZ0MmRWaXdKTmQ0dXUxelU0N0N6SGJhVlkxWUdjb0ZkWWt1am9aSUtMYjVvb1Q3MGpxM2M1bUJVZENDZmlHNV81ejBqQUp0QTBr?oc=5",
+    "published": "2026-12-02 17:47",
+    "japanese_summary": "NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定 NHK",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15Mkt1SVZxLTBFWmtWQmpSalRlQUpRZ2tqclY3SzZxUzE5MG9zQnZ0MmRWaXdKTmQ0dXUxelU0N0N6SGJhVlkxWUdjb0ZkWWt1am9aSUtMYjVvb1Q3MGpxM2M1bUJVZENDZmlHNV81ejBqQUp0QTBr?oc=5",
+    "chinese_title": "NHK特别节目《超级AI社会》野田洋二郎、黑木春出演",
+    "chinese_summary": "NHK特别“超级AI社会”野田洋二郎和黑木春亮相NHK",
+    "detailed_japanese": "NHKは「NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "NHK 报道称，“野田洋二郎和黑木春将出现在 NHK 特别节目《超级人工智能社会》中。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "スペシャル-special",
+        "reading": "すぺしゃる",
+        "meaning": "特别特别",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「スペシャル-specialの＋名词」构成修饰关系。",
+        "example": "NHKは「NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "NHKは「NHKスペシャル「超AI社会」 野田洋次郎さん・黒木華さん 出演決定」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "詳細",
+        "reading": "しょうさい",
+        "meaning": "细节",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「詳細の＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 66.94313809791666
+  },
+  {
+    "category": "军事",
+    "title": "中国軍、東シナ海上空で実戦想定パトロール 「日本の挑発に対応」",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EVmkwUFhJcUtlcHY0QTNadEJzZjNqOUZkTndwNmFfbzZ3RnlaUFp4ckt3U0Y4WGhjdjdKTi13S0VCblpTYkJBZ1dzMk1rRGx3X2hSeHJRcnNTZ3BsTmN0UURLMWZkNmgtaG5nSw?oc=5",
+    "published": "2026-12-02 19:34",
+    "japanese_summary": "中国軍、東シナ海上空で実戦想定パトロール 「日本の挑発に対応」 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EVmkwUFhJcUtlcHY0QTNadEJzZjNqOUZkTndwNmFfbzZ3RnlaUFp4ckt3U0Y4WGhjdjdKTi13S0VCblpTYkJBZ1dzMk1rRGx3X2hSeHJRcnNTZ3BsTmN0UURLMWZkNmgtaG5nSw?oc=5",
+    "chinese_title": "中国军队在东海进行战斗模拟巡逻“回应日本挑衅”",
+    "chinese_summary": "中国军队在东海进行战争式巡逻“回应日本挑衅” 日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「中国軍、東シナ海上空で実戦想定パトロール 「日本の挑発に対応」」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "《日本经济新闻》报道称，“中国军队在东海上空进行实战式巡逻，‘回应日本的挑衅’。”由于我们无法从原文中检索到足够的文字，请查看来源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "パトロール-patrol",
+        "reading": "ぱとろーる",
+        "meaning": "巡逻巡逻",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「パトロール-patrolの＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「中国軍、東シナ海上空で実戦想定パトロール 「日本の挑発に対応」」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「中国軍、東シナ海上空で実戦想定パトロール 「日本の挑発に対応」」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "詳細",
+        "reading": "しょうさい",
+        "meaning": "细节",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「詳細の＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 55.83480476458333
+  }
+]
