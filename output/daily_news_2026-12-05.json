@@ -1,0 +1,522 @@
+[
+  {
+    "category": "新闻",
+    "title": "TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xVndqY05UVTJ5dkF6bERzV3AzMDllRGc4MEVJQThwdkRrRDVvbUZZUURxcUIycmlVNTdZQmJpRkgzZ291UkxFa0RpS1F2a2tsMi11VXVZZUtZRzFrT2t4MFlwclpHWVk0Vm0yRA?oc=5",
+    "published": "2026-12-05 06:18",
+    "japanese_summary": "TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xVndqY05UVTJ5dkF6bERzV3AzMDllRGc4MEVJQThwdkRrRDVvbUZZUURxcUIycmlVNTdZQmJpRkgzZ291UkxFa0RpS1F2a2tsMi11VXVZZUtZRzFrT2t4MFlwclpHWVk0Vm0yRA?oc=5",
+    "chinese_title": "台积电对美增资16万亿日元 宣布计划与特朗普增产AI半导体",
+    "chinese_summary": "台积电宣布增加美国投资16万亿日元并与特朗普增产AI半导体 日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“台积电与特朗普一起宣布向美国增加16万亿日元投资，并增加人工智能半导体的产量。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "トランプ-trump",
+        "reading": "とらんぷ",
+        "meaning": "特朗普-特朗普",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「トランプ-trumpの＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明」と報じました。"
+      },
+      {
+        "word": "円-助数詞",
+        "reading": "えん",
+        "meaning": "圆对应",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「円-助数詞の＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "積み増す",
+        "reading": "つみまし",
+        "meaning": "增加",
+        "pos": "动词",
+        "usage": "原形是「積み増す」，文中形式是「積み増し」。活用类型：五段-サ行。",
+        "example": "日本経済新聞は「TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 63.47732621805555
+  },
+  {
+    "category": "政治",
+    "title": "党首収入 首相突出２．６億円 政治資金報告書 ２位・玉木氏の５倍",
+    "source": "読売新聞",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wc05PazZjcFI3M3hQaEk5U0lab0pyRUNkWjg5WWtVeU9LaWtkR05MRWNIV3JiZWJlQllOeUgwZ1hab3RMZFA3a0VfaWpub3JLM2NYbHJXSUJINzF6WkN3Y3NCVQ?oc=5",
+    "published": "2026-12-05 05:00",
+    "japanese_summary": "党首収入 首相突出２．６億円 政治資金報告書 ２位・玉木氏の５倍 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wc05PazZjcFI3M3hQaEk5U0lab0pyRUNkWjg5WWtVeU9LaWtkR05MRWNIV3JiZWJlQllOeUgwZ1hab3RMZFA3a0VfaWpub3JLM2NYbHJXSUJINzF6WkN3Y3NCVQ?oc=5",
+    "chinese_title": "党魁收入：2.6亿日元，超过首相；政治资助报告：是第二名玉木先生的5倍",
+    "chinese_summary": "党魁收入：2.6亿日元，超过首相；政治资助报告：玉木先生的5倍，读卖新闻第2名",
+    "detailed_japanese": "読売新聞は「党首収入 首相突出２．６億円 政治資金報告書 ２位・玉木氏の５倍」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "《读卖新闻》报道称，“党魁的收入为2.6亿日元，比首相还多，是政治资金报告中排名第二的玉木先生的五倍。”由于我们无法从原文中检索到足够的文字，请检查来源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "円-助数詞",
+        "reading": "えん",
+        "meaning": "圆对应",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「円-助数詞の＋名词」构成修饰关系。",
+        "example": "読売新聞は「党首収入 首相突出２．６億円 政治資金報告書 ２位・玉木氏の５倍」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "読み売り",
+        "reading": "よみうり",
+        "meaning": "读卖",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「読み売りの＋名词」构成修饰关系。",
+        "example": "読売新聞は「党首収入 首相突出２．６億円 政治資金報告書 ２位・玉木氏の５倍」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "読売新聞は「党首収入 首相突出２．６億円 政治資金報告書 ２位・玉木氏の５倍」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 53.82732621805556
+  },
+  {
+    "category": "经济",
+    "title": "日経平均は荒い値動き、為替介入の警戒根強く",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZnhTWG8xaUViSkc0WXB0UjJHczNETzdqNWlWMnFDSjJ6MmtyTDhKZlpZcmE0S2RocGd3SmNtZ2Q2blVkeEs5dnVaclNwaExCLTdXWmlYa0hhVDYyb1NHdERWVmRCeHliZVY2UQ?oc=5",
+    "published": "2026-12-05 04:00",
+    "japanese_summary": "日経平均は荒い値動き、為替介入の警戒根強く 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZnhTWG8xaUViSkc0WXB0UjJHczNETzdqNWlWMnFDSjJ6MmtyTDhKZlpZcmE0S2RocGd3SmNtZ2Q2blVkeEs5dnVaclNwaExCLTdXWmlYa0hhVDYyb1NHdERWVmRCeHliZVY2UQ?oc=5",
+    "chinese_title": "日经225指数走势粗暴，外汇干预担忧根深蒂固",
+    "chinese_summary": "日经225平均线价格走势粗暴，外汇干预担忧强烈 日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「日経平均は荒い値動き、為替介入の警戒根強く」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“日经平均价格走势剧烈，人们对外汇干预存在根深蒂固的担忧。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "根強い",
+        "reading": "ねづよく",
+        "meaning": "根深蒂固",
+        "pos": "形容词",
+        "usage": "原形是「根強い」，可按语境变为过去式、否定式或副词形式。",
+        "example": "日本経済新聞は「日経平均は荒い値動き、為替介入の警戒根強く」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「日経平均は荒い値動き、為替介入の警戒根強く」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "値動き",
+        "reading": "ねうごき",
+        "meaning": "价格变动",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「値動きの＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「日経平均は荒い値動き、為替介入の警戒根強く」と報じました。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 55.32732621805556
+  },
+  {
+    "category": "娱乐",
+    "title": "オリコンニュース：寺脇康文、約30年ぶりのフジ月9ドラマ出演が決定 『ラスト・サイレン』で消防署の署長に［コメントあり］",
+    "source": "毎日新聞",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVFRpOE82WmQtMXNqRTRDSjkyYnhVbEExRG1vVERURlpzY2pvM056M1NpQlNSN2NyeEpDVmVnclVzOHNvRUpLRmhmVzc2SnU1ZkszUnZzOWNYNWdYVURxRGd5cHVmOVBZ?oc=5",
+    "published": "2026-12-05 05:30",
+    "japanese_summary": "オリコンニュース：寺脇康文、約30年ぶりのフジ月9ドラマ出演が決定 『ラスト・サイレン』で消防署の署長に［コメントあり］ 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVFRpOE82WmQtMXNqRTRDSjkyYnhVbEExRG1vVERURlpzY2pvM056M1NpQlNSN2NyeEpDVmVnclVzOHNvRUpLRmhmVzc2SnU1ZkszUnZzOWNYNWdYVURxRGd5cHVmOVBZ?oc=5",
+    "chinese_title": "Oricon新闻：寺胁康文时隔30年首次出演富士九月剧《最后的海妖》，饰演消防队队长【附评论】",
+    "chinese_summary": "Oricon新闻：寺胁康文将在富士9月电视剧《最后的海妖》中饰演消防队队长，时隔约30年首次出演[附评论]每日新闻",
+    "detailed_japanese": "毎日新聞は「オリコンニュース：寺脇康文、約30年ぶりのフジ月9ドラマ出演が決定 『ラスト・サイレン』で消防署の署長に［コメントあり］」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "《每日新闻》报道称，“Oricon 新闻：寺胁康文将在《最后的警笛》中饰演消防队长，这是约 30 年来首次出现在富士九月电视剧中[已提供评论]。”请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "コメント-comment",
+        "reading": "こめんと",
+        "meaning": "评论-评论",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「コメント-commentの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：寺脇康文、約30年ぶりのフジ月9ドラマ出演が決定 『ラスト・サイレン』で消防署の署長に［コメントあり］」と報じ"
+      },
+      {
+        "word": "サイレン-siren",
+        "reading": "さいれん",
+        "meaning": "塞壬-塞壬",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「サイレン-sirenの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：寺脇康文、約30年ぶりのフジ月9ドラマ出演が決定 『ラスト・サイレン』で消防署の署長に［コメントあり］」と報じ"
+      },
+      {
+        "word": "ニュース-news",
+        "reading": "にゅーす",
+        "meaning": "新闻新闻",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ニュース-newsの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：寺脇康文、約30年ぶりのフジ月9ドラマ出演が決定 『ラスト・サイレン』で消防署の署長に［コメントあり］」と報じ"
+      },
+      {
+        "word": "ドラマ-drama",
+        "reading": "どらま",
+        "meaning": "戏剧",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ドラマ-dramaの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：寺脇康文、約30年ぶりのフジ月9ドラマ出演が決定 『ラスト・サイレン』で消防署の署長に［コメントあり］」と報じ"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "ラスト-last",
+        "reading": "らすと",
+        "meaning": "最后最后",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ラスト-lastの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：寺脇康文、約30年ぶりのフジ月9ドラマ出演が決定 『ラスト・サイレン』で消防署の署長に［コメントあり］」と報じ"
+      }
+    ],
+    "grammar": [],
+    "score": 63.07732621805556
+  },
+  {
+    "category": "体育",
+    "title": "【結果速報】U-17日本代表対U-17コロンビア代表 スタメン・試合経過・得点情報 FIFA U-17ワールドカップ カタール 2026",
+    "source": "フットボールチャンネル",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPdV8wYmhzRlpjM3cwT1VoYjNlVWFNZ1lYYTd4dkJqU2FlU0NSSk0yTlNuQktOYzZCTm1TNkFJWExBbXlKWl85eE1UXzIwbW1ELVZOYWI2QnB5T0lHZk5fWkpSX0E?oc=5",
+    "published": "2026-12-05 03:04",
+    "japanese_summary": "【結果速報】U-17日本代表対U-17コロンビア代表 スタメン・試合経過・得点情報 FIFA U-17ワールドカップ カタール 2026 フットボールチャンネル",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPdV8wYmhzRlpjM3cwT1VoYjNlVWFNZ1lYYTd4dkJqU2FlU0NSSk0yTlNuQktOYzZCTm1TNkFJWExBbXlKWl85eE1UXzIwbW1ELVZOYWI2QnB5T0lHZk5fWkpSX0E?oc=5",
+    "chinese_title": "[突发赛果] 日本 U-17 国家队 vs 哥伦比亚 U-17 国家队 首发阵容、比赛进展和得分信息 FIFA U-17 卡塔尔 2026 年世界杯",
+    "chinese_summary": "[突发赛果] 日本 U-17 国家队 vs 哥伦比亚 U-17 国家队 首发阵容、比赛进展和得分信息 FIFA U-17 世界杯卡塔尔 2026 足球频道",
+    "detailed_japanese": "フットボールチャンネルは「【結果速報】U-17日本代表対U-17コロンビア代表 スタメン・試合経過・得点情報 FIFA U-17ワールドカップ カタール 2026」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "足球频道报道，“[最新结果] U-17 日本国家队 vs. U-17 哥伦比亚国家队 首发阵容、比赛进度和比分信息 FIFA U-17 世界杯卡塔尔 2026。” 请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "スタメン-starting member",
+        "reading": "すためん",
+        "meaning": "起始成员",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「スタメン-starting memberの＋名词」构成修饰关系。",
+        "example": "フットボールチャンネルは「【結果速報】U-17日本代表対U-17コロンビア代表 スタメン・試合経過・得点情報 FIFA U-17ワールドカッ"
+      },
+      {
+        "word": "フットボール-football",
+        "reading": "ふっとぼーる",
+        "meaning": "足球-足球",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「フットボール-footballの＋名词」构成修饰关系。",
+        "example": "フットボールチャンネルは「【結果速報】U-17日本代表対U-17コロンビア代表 スタメン・試合経過・得点情報 FIFA U-17ワールドカッ"
+      },
+      {
+        "word": "チャンネル-channel",
+        "reading": "ちゃんねる",
+        "meaning": "频道-频道",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「チャンネル-channelの＋名词」构成修饰关系。",
+        "example": "フットボールチャンネルは「【結果速報】U-17日本代表対U-17コロンビア代表 スタメン・試合経過・得点情報 FIFA U-17ワールドカッ"
+      },
+      {
+        "word": "コロン-cologne",
+        "reading": "ころん",
+        "meaning": "科隆",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「コロン-cologneの＋名词」构成修饰关系。",
+        "example": "フットボールチャンネルは「【結果速報】U-17日本代表対U-17コロンビア代表 スタメン・試合経過・得点情報 FIFA U-17ワールドカッ"
+      },
+      {
+        "word": "ワールド-world",
+        "reading": "わーるど",
+        "meaning": "世界-世界",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ワールド-worldの＋名词」构成修饰关系。",
+        "example": "フットボールチャンネルは「【結果速報】U-17日本代表対U-17コロンビア代表 スタメン・試合経過・得点情報 FIFA U-17ワールドカッ"
+      },
+      {
+        "word": "カタール-Qatar",
+        "reading": "かたーる",
+        "meaning": "卡塔尔",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「カタール-Qatarの＋名词」构成修饰关系。",
+        "example": "フットボールチャンネルは「【結果速報】U-17日本代表対U-17コロンビア代表 スタメン・試合経過・得点情報 FIFA U-17ワールドカッ"
+      }
+    ],
+    "grammar": [],
+    "score": 53.86065955138889
+  },
+  {
+    "category": "社会",
+    "title": "災害情報：地震",
+    "source": "FNNプライムオンライン",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ3ZGSVlkRlU3V2l2bTJYaWdVcm92anRUN3hGNVVOZ3J2X2xIZmExczJER0V1S0dEMVo0WlFGS1pOeFBBajVJVTUyM0pjRWFzTEx6cS1lUk9ybnVBM3FBOGkxUUI0RGFqcDBsT0p0Slh5OEpNMHdBWGI5cEdseURmM19sRF9QRk55d1pwQUQ3Wkc0OVdnUjRXRWNHWXFiME0xdEMwSWplUjBuWTNQdFIxYks4dnBEdVFYSzVpZ0kzZzlnT3kxNUNnc3NqSG1nMVM2?oc=5",
+    "published": "2026-12-05 01:28",
+    "japanese_summary": "災害情報：地震 FNNプライムオンライン",
+    "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ3ZGSVlkRlU3V2l2bTJYaWdVcm92anRUN3hGNVVOZ3J2X2xIZmExczJER0V1S0dEMVo0WlFGS1pOeFBBajVJVTUyM0pjRWFzTEx6cS1lUk9ybnVBM3FBOGkxUUI0RGFqcDBsT0p0Slh5OEpNMHdBWGI5cEdseURmM19sRF9QRk55d1pwQUQ3Wkc0OVdnUjRXRWNHWXFiME0xdEMwSWplUjBuWTNQdFIxYks4dnBEdVFYSzVpZ0kzZzlnT3kxNUNnc3NqSG1nMVM2?oc=5",
+    "chinese_title": "灾害信息：地震",
+    "chinese_summary": "灾害信息：地震 FNN Prime Online",
+    "detailed_japanese": "FNNプライムオンラインは「災害情報：地震」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "FNN Prime Online报道了“灾害信息：地震”。请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "プライム-prime",
+        "reading": "ぷらいむ",
+        "meaning": "素数素数",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「プライム-primeの＋名词」构成修饰关系。",
+        "example": "FNNプライムオンラインは「災害情報：地震」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "ライン-line",
+        "reading": "らいん",
+        "meaning": "线-线",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ライン-lineの＋名词」构成修饰关系。",
+        "example": "FNNプライムオンラインは「災害情報：地震」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "FNNプライムオンラインは「災害情報：地震」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 56.06065955138889
+  },
+  {
+    "category": "数码科技",
+    "title": "TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xVndqY05UVTJ5dkF6bERzV3AzMDllRGc4MEVJQThwdkRrRDVvbUZZUURxcUIycmlVNTdZQmJpRkgzZ291UkxFa0RpS1F2a2tsMi11VXVZZUtZRzFrT2t4MFlwclpHWVk0Vm0yRA?oc=5",
+    "published": "2026-12-05 06:18",
+    "japanese_summary": "TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xVndqY05UVTJ5dkF6bERzV3AzMDllRGc4MEVJQThwdkRrRDVvbUZZUURxcUIycmlVNTdZQmJpRkgzZ291UkxFa0RpS1F2a2tsMi11VXVZZUtZRzFrT2t4MFlwclpHWVk0Vm0yRA?oc=5",
+    "chinese_title": "台积电对美增资16万亿日元 宣布计划与特朗普增产AI半导体",
+    "chinese_summary": "台积电宣布增加美国投资16万亿日元并与特朗普增产AI半导体 日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“台积电与特朗普一起宣布向美国增加16万亿日元投资，并增加人工智能半导体的产量。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "トランプ-trump",
+        "reading": "とらんぷ",
+        "meaning": "特朗普-特朗普",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「トランプ-trumpの＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明」と報じました。"
+      },
+      {
+        "word": "円-助数詞",
+        "reading": "えん",
+        "meaning": "圆对应",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「円-助数詞の＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "積み増す",
+        "reading": "つみまし",
+        "meaning": "增加",
+        "pos": "动词",
+        "usage": "原形是「積み増す」，文中形式是「積み増し」。活用类型：五段-サ行。",
+        "example": "日本経済新聞は「TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「TSMC、米国投資16兆円積み増し AI半導体増産へトランプ氏と表明」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 63.47732621805555
+  },
+  {
+    "category": "军事",
+    "title": "中国軍はなぜ日本を名指ししたのか 東シナ海で異例のパトロール発表 #エキスパートトピ(高橋浩祐)へのコメント",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSGVnNUNUTWdOcDRfRFRWNktGZ2luTi1oTUE2cC1teXFPN1FqWEVQVnJkWUZsRjN0NlgxbXg1ekhMUGFkWlFTRE1icG1XMkpwSmZzRG9MZTMtT1duTkRrTndWY3E5ek5obzFteWJ2WlQ3bWNURG9oNWRjV2ttOFNRMmd4TU56TUlsaHpFV2JR?oc=5",
+    "published": "2026-12-04 14:17",
+    "japanese_summary": "中国軍はなぜ日本を名指ししたのか 東シナ海で異例のパトロール発表 #エキスパートトピ(高橋浩祐)へのコメント Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSGVnNUNUTWdOcDRfRFRWNktGZ2luTi1oTUE2cC1teXFPN1FqWEVQVnJkWUZsRjN0NlgxbXg1ekhMUGFkWlFTRE1icG1XMkpwSmZzRG9MZTMtT1duTkRrTndWY3E5ek5obzFteWJ2WlQ3bWNURG9oNWRjV2ttOFNRMmd4TU56TUlsaHpFV2JR?oc=5",
+    "chinese_title": "中国军方为何点名日本？东海不寻常的巡逻公告#ExpertTopi（高桥浩介）的评论",
+    "chinese_summary": "中国军方为何点名日本？东海史无前例的巡逻公告#专家主题评论（高桥浩介）雅虎！消息",
+    "detailed_japanese": "Yahoo!ニュースは「中国軍はなぜ日本を名指ししたのか 東シナ海で異例のパトロール発表 #エキスパートトピ(高橋浩祐)へのコメント」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "雅虎！新闻报道称，“中国军方为何点名日本？”对东海不寻常巡逻公告的评论#Expert Topi (Kosuke Takahashi)。''请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "エキスパート-expert",
+        "reading": "えきすぱーと",
+        "meaning": "专家-专家",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「エキスパート-expertの＋名词」构成修饰关系。",
+        "example": "Yahoo!ニュースは「中国軍はなぜ日本を名指ししたのか 東シナ海で異例のパトロール発表 #エキスパートトピ(高橋浩祐)へのコメント」と報じ"
+      },
+      {
+        "word": "パトロール-patrol",
+        "reading": "ぱとろーる",
+        "meaning": "巡逻巡逻",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「パトロール-patrolの＋名词」构成修饰关系。",
+        "example": "Yahoo!ニュースは「中国軍はなぜ日本を名指ししたのか 東シナ海で異例のパトロール発表 #エキスパートトピ(高橋浩祐)へのコメント」と報じ"
+      },
+      {
+        "word": "コメント-comment",
+        "reading": "こめんと",
+        "meaning": "评论-评论",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「コメント-commentの＋名词」构成修饰关系。",
+        "example": "Yahoo!ニュースは「中国軍はなぜ日本を名指ししたのか 東シナ海で異例のパトロール発表 #エキスパートトピ(高橋浩祐)へのコメント」と報じ"
+      },
+      {
+        "word": "ニュース-news",
+        "reading": "にゅーす",
+        "meaning": "新闻新闻",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ニュース-newsの＋名词」构成修饰关系。",
+        "example": "Yahoo!ニュースは「中国軍はなぜ日本を名指ししたのか 東シナ海で異例のパトロール発表 #エキスパートトピ(高橋浩祐)へのコメント」と報じ"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "Yahoo!ニュースは「中国軍はなぜ日本を名指ししたのか 東シナ海で異例のパトロール発表 #エキスパートトピ(高橋浩祐)へのコメント」と報じ"
+      }
+    ],
+    "grammar": [],
+    "score": 40.468992884722226
+  }
+]
