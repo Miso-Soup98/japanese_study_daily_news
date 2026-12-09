@@ -1,0 +1,522 @@
+[
+  {
+    "category": "新闻",
+    "title": "東証寄り付き 日経平均は反落 一時900円安、米半導体株安で",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nb3k2ZkRmSFd0WFo1ZkI3TVA3aW1xM1dJTmwxMTlZZE1ldEdqU29ZNFFfOFR6VnVhMVRKWjZyWmpaLWFyLUgydVZTcUpKQ05GTzZyVVpBWnFQVGdyeTgzeGxSbUJjTGFhRlFnWQ?oc=5",
+    "published": "2026-12-09 09:27",
+    "japanese_summary": "東証寄り付き 日経平均は反落 一時900円安、米半導体株安で 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nb3k2ZkRmSFd0WFo1ZkI3TVA3aW1xM1dJTmwxMTlZZE1ldEdqU29ZNFFfOFR6VnVhMVRKWjZyWmpaLWFyLUgydVZTcUpKQ05GTzZyVVpBWnFQVGdyeTgzeGxSbUJjTGFhRlFnWQ?oc=5",
+    "chinese_title": "东京证交所逼近美国半导体股，日经指数一度下跌 900 日元",
+    "chinese_summary": "随着东京证券交易所逼近，日经平均指数一度下跌 900 日元，日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「東証寄り付き 日経平均は反落 一時900円安、米半導体株安で」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“随着东京证券交易所向股市靠拢，美国半导体股票下跌，日经平均指数一度下跌 900 日元。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "寄り付き",
+        "reading": "よりつき",
+        "meaning": "方法",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「寄り付きの＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「東証寄り付き 日経平均は反落 一時900円安、米半導体株安で」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「東証寄り付き 日経平均は反落 一時900円安、米半導体株安で」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "詳細",
+        "reading": "しょうさい",
+        "meaning": "细节",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「詳細の＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 63.6316054575
+  },
+  {
+    "category": "政治",
+    "title": "「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉",
+    "source": "朝日新聞",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yUW45aW9ZZFhLcERDbkFrZy1NaElhTnZ5TV9CdU80NXM0LXFjYUhneEVtSzIwOUJBRDAwQ1I4aldxdWh3bVRYeEV5OC13Tmp1YXhkLU1UM2VRRXNXVjVyVUM1ODU0TU0?oc=5",
+    "published": "2026-12-09 05:30",
+    "japanese_summary": "「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉 朝日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yUW45aW9ZZFhLcERDbkFrZy1NaElhTnZ5TV9CdU80NXM0LXFjYUhneEVtSzIwOUJBRDAwQ1I4aldxdWh3bVRYeEV5OC13Tmp1YXhkLU1UM2VRRXNXVjVyVUM1ODU0TU0?oc=5",
+    "chinese_title": "“这个决定正确吗？即使是现在……”前首相福田康夫留下的一句话",
+    "chinese_summary": "“这个决定是正确的吗？我仍然想知道……”前首相福田康夫朝日新闻留下的一句话",
+    "detailed_japanese": "朝日新聞は「「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "《朝日新闻》报道称，“这个决定正确吗？”即使是现在……”是前首相福田康夫留下的一句话。“请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "正しい",
+        "reading": "ただしかっ",
+        "meaning": "正确的",
+        "pos": "形容词",
+        "usage": "原形是「正しい」，可按语境变为过去式、否定式或副词形式。",
+        "example": "朝日新聞は「「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "朝日新聞は「「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "首相",
+        "reading": "しゅしょう",
+        "meaning": "总理",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「首相の＋名词」构成修饰关系。",
+        "example": "朝日新聞は「「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉」と報じました。"
+      }
+    ],
+    "grammar": [],
+    "score": 52.6566054575
+  },
+  {
+    "category": "经济",
+    "title": "東証寄り付き 日経平均は反落 一時900円安、米半導体株安で",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nb3k2ZkRmSFd0WFo1ZkI3TVA3aW1xM1dJTmwxMTlZZE1ldEdqU29ZNFFfOFR6VnVhMVRKWjZyWmpaLWFyLUgydVZTcUpKQ05GTzZyVVpBWnFQVGdyeTgzeGxSbUJjTGFhRlFnWQ?oc=5",
+    "published": "2026-12-09 09:27",
+    "japanese_summary": "東証寄り付き 日経平均は反落 一時900円安、米半導体株安で 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nb3k2ZkRmSFd0WFo1ZkI3TVA3aW1xM1dJTmwxMTlZZE1ldEdqU29ZNFFfOFR6VnVhMVRKWjZyWmpaLWFyLUgydVZTcUpKQ05GTzZyVVpBWnFQVGdyeTgzeGxSbUJjTGFhRlFnWQ?oc=5",
+    "chinese_title": "东京证交所逼近美国半导体股，日经指数一度下跌 900 日元",
+    "chinese_summary": "随着东京证券交易所逼近，日经平均指数一度下跌 900 日元，日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「東証寄り付き 日経平均は反落 一時900円安、米半導体株安で」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“随着东京证券交易所向股市靠拢，美国半导体股票下跌，日经平均指数一度下跌 900 日元。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "寄り付き",
+        "reading": "よりつき",
+        "meaning": "方法",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「寄り付きの＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「東証寄り付き 日経平均は反落 一時900円安、米半導体株安で」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「東証寄り付き 日経平均は反落 一時900円安、米半導体株安で」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "詳細",
+        "reading": "しょうさい",
+        "meaning": "细节",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「詳細の＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 63.6316054575
+  },
+  {
+    "category": "娱乐",
+    "title": "オリコンニュース：人気BLコミックス『睨めば恋』実写ドラマ化決定 W主演の“睨み”ビジュアル公開",
+    "source": "毎日新聞",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WeWJyWWhsMVlGeldCVzlNeUVCSmdOTm16TnNLSEktcW1vMkZ2dlpOeWJlcy1KXzNNdGVfZXhrV25YaktHR21sTnlqVmQ4QldNeXRTakNTaTZUbUVQbHU0X25OYXFXOFk3?oc=5",
+    "published": "2026-12-09 07:00",
+    "japanese_summary": "オリコンニュース：人気BLコミックス『睨めば恋』実写ドラマ化決定 W主演の“睨み”ビジュアル公開 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WeWJyWWhsMVlGeldCVzlNeUVCSmdOTm16TnNLSEktcW1vMkZ2dlpOeWJlcy1KXzNNdGVfZXhrV25YaktHR21sTnlqVmQ4QldNeXRTakNTaTZUbUVQbHU0X25OYXFXOFk3?oc=5",
+    "chinese_title": "Oricon新闻：人气BL漫画《Glare Meba Koi》决定拍成真人剧《Glame》视觉图公开",
+    "chinese_summary": "Oricon新闻：人气BL漫画《Glare Meba Koi》决定真人剧，W主演的《Glame》视觉图发布《每日新闻》",
+    "detailed_japanese": "毎日新聞は「オリコンニュース：人気BLコミックス『睨めば恋』実写ドラマ化決定 W主演の“睨み”ビジュアル公開」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "《每日新闻》报道称，“Oricon新闻：人气BL漫画《Girameba Koi》将被拍成真人剧，W主演的《Girame》视觉图已公开。”由于我们无法从原始文章中检索到足够的文字，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "ビジュアル-visual",
+        "reading": "びじゅある",
+        "meaning": "视觉-视觉",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ビジュアル-visualの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：人気BLコミックス『睨めば恋』実写ドラマ化決定 W主演の“睨み”ビジュアル公開」と報じました。"
+      },
+      {
+        "word": "コミック-comic",
+        "reading": "こみっくす",
+        "meaning": "漫画",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「コミック-comicの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：人気BLコミックス『睨めば恋』実写ドラマ化決定 W主演の“睨み”ビジュアル公開」と報じました。"
+      },
+      {
+        "word": "ニュース-news",
+        "reading": "にゅーす",
+        "meaning": "新闻新闻",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ニュース-newsの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：人気BLコミックス『睨めば恋』実写ドラマ化決定 W主演の“睨み”ビジュアル公開」と報じました。"
+      },
+      {
+        "word": "ドラマ-drama",
+        "reading": "どらま",
+        "meaning": "戏剧",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ドラマ-dramaの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「オリコンニュース：人気BLコミックス『睨めば恋』実写ドラマ化決定 W主演の“睨み”ビジュアル公開」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "毎日新聞は「オリコンニュース：人気BLコミックス『睨めば恋』実写ドラマ化決定 W主演の“睨み”ビジュアル公開」と報じました。"
+      }
+    ],
+    "grammar": [],
+    "score": 62.4066054575
+  },
+  {
+    "category": "体育",
+    "title": "【ワールドカップ・敗北の糧】日本代表、敗れてこそ。挫折が改善を生んだＷ杯史、中田英寿の出現",
+    "source": "webスポルティーバ",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUFNyX2JrVWM2RXJXN2hoWThoYzMwNVJkVG5GNlJyWno3ajNhSjJtak13dU1zcGh1bDVFcWFKYzZ5Yl96ci16b1V1Y1dacjFCdkNWRzlHUkk0aVg3bTFwbGNneXZEWlg5T1RnMnQ3QS04cDUxdDdrcFZWdzJJTUJfVQ?oc=5",
+    "published": "2026-12-09 06:45",
+    "japanese_summary": "【ワールドカップ・敗北の糧】日本代表、敗れてこそ。挫折が改善を生んだＷ杯史、中田英寿の出現 webスポルティーバ",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUFNyX2JrVWM2RXJXN2hoWThoYzMwNVJkVG5GNlJyWno3ajNhSjJtak13dU1zcGh1bDVFcWFKYzZ5Yl96ci16b1V1Y1dacjFCdkNWRzlHUkk0aVg3bTFwbGNneXZEWlg5T1RnMnQ3QS04cDUxdDdrcFZWdzJJTUJfVQ?oc=5",
+    "chinese_title": "【世界杯-失败的食物】日本国家队必须输。世界杯历史上挫折带来进步，中田秀寿的出现",
+    "chinese_summary": "【世界杯-失败的食物】日本国家队必须输。世界杯历史上的挫折带来进步，中田秀寿 web Sportiva 的出现",
+    "detailed_japanese": "webスポルティーバは「【ワールドカップ・敗北の糧】日本代表、敗れてこそ。挫折が改善を生んだＷ杯史、中田英寿の出現」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "Web Sportiva 报道称，“[世界杯 - 失败的食物] 日本国家队肯定输了。世界杯的历史就是挫折带来进步，中田秀寿的出现。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "ワールド-world",
+        "reading": "わーるど",
+        "meaning": "世界-世界",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ワールド-worldの＋名词」构成修饰关系。",
+        "example": "webスポルティーバは「【ワールドカップ・敗北の糧】日本代表、敗れてこそ。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "スポルティーバ",
+        "reading": "",
+        "meaning": "体育运动",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「スポルティーバの＋名词」构成修饰关系。",
+        "example": "webスポルティーバは「【ワールドカップ・敗北の糧】日本代表、敗れてこそ。"
+      },
+      {
+        "word": "カップ-cup",
+        "reading": "かっぷ",
+        "meaning": "杯杯",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「カップ-cupの＋名词」构成修饰关系。",
+        "example": "webスポルティーバは「【ワールドカップ・敗北の糧】日本代表、敗れてこそ。"
+      },
+      {
+        "word": "敗れる",
+        "reading": "やぶれ",
+        "meaning": "被击败",
+        "pos": "动词",
+        "usage": "原形是「敗れる」，文中形式是「敗れ」。活用类型：下一段-ラ行。",
+        "example": "webスポルティーバは「【ワールドカップ・敗北の糧】日本代表、敗れてこそ。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "挫折が改善を生んだＷ杯史、中田英寿の出現」と報じました。"
+      }
+    ],
+    "grammar": [],
+    "score": 45.2816054575
+  },
+  {
+    "category": "社会",
+    "title": "青森：八戸市 車で地震避難抑止へ 渋滞課題 「徒歩が速い」周知に力：地域ニュース",
+    "source": "読売新聞",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rWWJLYW1WYUNsNHpvbDRCcGZBOXpxX2ZWV1lETktxVTB3Q2J5eUdtak5jMXdfSHRMSF9Ja3BiRWxTb0VrWjQtSThrQmdMUUcyV1FTTG94Z3VxRk0xaGZsVktCbUdnYVdqdVo4b0pOWU8xZw?oc=5",
+    "published": "2026-12-09 05:00",
+    "japanese_summary": "青森：八戸市 車で地震避難抑止へ 渋滞課題 「徒歩が速い」周知に力：地域ニュース 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rWWJLYW1WYUNsNHpvbDRCcGZBOXpxX2ZWV1lETktxVTB3Q2J5eUdtak5jMXdfSHRMSF9Ja3BiRWxTb0VrWjQtSThrQmdMUUcyV1FTTG94Z3VxRk0xaGZsVktCbUdnYVdqdVo4b0pOWU8xZw?oc=5",
+    "chinese_title": "青森县：八户市使用汽车来阻止地震疏散、交通拥堵问题，努力传播“步行更快”的意识：当地新闻",
+    "chinese_summary": "青森县：八户市使用汽车来阻止地震疏散、交通拥堵问题，帮助传播“步行更快”的意识：当地新闻 读卖新闻",
+    "detailed_japanese": "読売新聞は「青森：八戸市 車で地震避難抑止へ 渋滞課題 「徒歩が速い」周知に力：地域ニュース」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "《读卖新闻》报道称，“青森县：八户市使用汽车来阻止地震疏散、解决拥堵问题、努力传播“步行更快”的意识：当地新闻。”请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "ニュース-news",
+        "reading": "にゅーす",
+        "meaning": "新闻新闻",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ニュース-newsの＋名词」构成修饰关系。",
+        "example": "読売新聞は「青森：八戸市 車で地震避難抑止へ 渋滞課題 「徒歩が速い」周知に力：地域ニュース」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "読み売り",
+        "reading": "よみうり",
+        "meaning": "读卖",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「読み売りの＋名词」构成修饰关系。",
+        "example": "読売新聞は「青森：八戸市 車で地震避難抑止へ 渋滞課題 「徒歩が速い」周知に力：地域ニュース」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "読売新聞は「青森：八戸市 車で地震避難抑止へ 渋滞課題 「徒歩が速い」周知に力：地域ニュース」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 59.4066054575
+  },
+  {
+    "category": "数码科技",
+    "title": "独メルクが高値圏 「3回目の上方修正」好感、AI半導体材料に高まる期待",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tNjZQSlhMUVp3azhOYlZqOXNMQkF1NGkzQXVxNFYyOWp3NHRTamdIU21SbS1meWY1XzJQQ1hfdzVlLTBFZlBTeDdmcGR5cC0yRjJ0d21fcE83dmthZEJkX3Zqci1Kb29ET3JMaHN6Q1VSS2ppVnhvOU5YZVpSUQ?oc=5",
+    "published": "2026-12-09 05:00",
+    "japanese_summary": "独メルクが高値圏 「3回目の上方修正」好感、AI半導体材料に高まる期待 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tNjZQSlhMUVp3azhOYlZqOXNMQkF1NGkzQXVxNFYyOWp3NHRTamdIU21SbS1meWY1XzJQQ1hfdzVlLTBFZlBTeDdmcGR5cC0yRjJ0d21fcE83dmthZEJkX3Zqci1Kb29ET3JMaHN6Q1VSS2ppVnhvOU5YZVpSUQ?oc=5",
+    "chinese_title": "德国默克处于高价区域，“第三次上修”利好情绪，AI半导体材料预期上升",
+    "chinese_summary": "德国默克处于高价区域，“第三次上修”利好人气，AI半导体材料预期上升 日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「独メルクが高値圏 「3回目の上方修正」好感、AI半導体材料に高まる期待」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“德国默克公司处于高价区间，‘第三次上调’给人留下了积极的印象，对AI半导体材料的期望上升。”由于我们无法从原始文章中检索到足够的文字，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "高まる",
+        "reading": "たかまる",
+        "meaning": "增加",
+        "pos": "动词",
+        "usage": "原形是「高まる」，文中形式是「高まる」。活用类型：五段-ラ行。",
+        "example": "日本経済新聞は「独メルクが高値圏 「3回目の上方修正」好感、AI半導体材料に高まる期待」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「独メルクが高値圏 「3回目の上方修正」好感、AI半導体材料に高まる期待」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "高値",
+        "reading": "たかね",
+        "meaning": "高价",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「高値の＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「独メルクが高値圏 「3回目の上方修正」好感、AI半導体材料に高まる期待」と報じました。"
+      }
+    ],
+    "grammar": [],
+    "score": 61.4066054575
+  },
+  {
+    "category": "军事",
+    "title": "空自機が中国軍の「異形機」の鮮明な姿を捉えた！ 特徴は“アゴと尻尾” 防衛省が画像を公開",
+    "source": "乗りものニュース",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwU2tOdkd6NkU5ZFdMQjVyVDRScVVkcDNLYjhNM0ZFd243MFpzV3h2bGZZdUdUbEJ3WDZrTVlnR2E5czZiQlBnVWFB?oc=5",
+    "published": "2026-12-09 06:12",
+    "japanese_summary": "空自機が中国軍の「異形機」の鮮明な姿を捉えた！ 特徴は“アゴと尻尾” 防衛省が画像を公開 乗りものニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwU2tOdkd6NkU5ZFdMQjVyVDRScVVkcDNLYjhNM0ZFd243MFpzV3h2bGZZdUdUbEJ3WDZrTVlnR2E5czZiQlBnVWFB?oc=5",
+    "chinese_title": "航空自卫队一架飞机清晰拍摄到中国军队“不寻常的飞机”！特点：“下巴和尾巴”国防部发布图像",
+    "chinese_summary": "航空自卫队一架飞机清晰拍摄到中国军队“不寻常的飞机”！特点：“下巴和尾巴”国防部发布图像",
+    "detailed_japanese": "乗りものニュースは「空自機が中国軍の「異形機」の鮮明な姿を捉えた！ 特徴は“アゴと尻尾” 防衛省が画像を公開」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "车讯：“航空自卫队一架飞机清晰拍摄到中国军队‘不寻常的飞机’”！它的特征是“下巴和尾巴”。国防部发布了一张图像。“请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "ニュース-news",
+        "reading": "にゅーす",
+        "meaning": "新闻新闻",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ニュース-newsの＋名词」构成修饰关系。",
+        "example": "乗りものニュースは「空自機が中国軍の「異形機」の鮮明な姿を捉えた！"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "捕らえる",
+        "reading": "とらえ",
+        "meaning": "捕获",
+        "pos": "动词",
+        "usage": "原形是「捕らえる」，文中形式是「捉え」。活用类型：下一段-ア行。",
+        "example": "乗りものニュースは「空自機が中国軍の「異形機」の鮮明な姿を捉えた！"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "特徴は“アゴと尻尾” 防衛省が画像を公開」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "乗り物",
+        "reading": "のりもの",
+        "meaning": "车辆",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「乗り物の＋名词」构成修饰关系。",
+        "example": "乗りものニュースは「空自機が中国軍の「異形機」の鮮明な姿を捉えた！"
+      }
+    ],
+    "grammar": [],
+    "score": 45.0066054575
+  }
+]
