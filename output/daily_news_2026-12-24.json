@@ -1,0 +1,522 @@
+[
+  {
+    "category": "新闻",
+    "title": "AI・半導体がけん引、信越でも大型投資 脱炭素にも商機",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43ZkFmeEpWQWh4Y25vbjNaUkktSkxvSnNpR09tVGx3eHZnLWZROXZGSm15N29IcEpLeHdJY0VrakNCdC1BNllXQm1ZeDNXLVVJNm9JX0ZPNWVwOEVkVG05Q0pIeEpBS2xVaW1McA?oc=5",
+    "published": "2026-12-24 05:00",
+    "japanese_summary": "AI・半導体がけん引、信越でも大型投資 脱炭素にも商機 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43ZkFmeEpWQWh4Y25vbjNaUkktSkxvSnNpR09tVGx3eHZnLWZROXZGSm15N29IcEpLeHdJY0VrakNCdC1BNllXQm1ZeDNXLVVJNm9JX0ZPNWVwOEVkVG05Q0pIeEpBS2xVaW1McA?oc=5",
+    "chinese_title": "AI、半导体驱动，信越大规模投资及脱碳商机",
+    "chinese_summary": "AI、半导体驱动，信越大规模投资，脱碳商机 日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「AI・半導体がけん引、信越でも大型投資 脱炭素にも商機」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“人工智能和半导体将成为推动力，信越也将进行大规模投资，为脱碳创造商机。”由于我们无法从原始文章中检索到足够的文字，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「AI・半導体がけん引、信越でも大型投資 脱炭素にも商機」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "詳細",
+        "reading": "しょうさい",
+        "meaning": "细节",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「詳細の＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "脱炭",
+        "reading": "だったん",
+        "meaning": "脱碳",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「脱炭の＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「AI・半導体がけん引、信越でも大型投資 脱炭素にも商機」と報じました。"
+      }
+    ],
+    "grammar": [],
+    "score": 63.767469830416665
+  },
+  {
+    "category": "政治",
+    "title": "政権、異論振り切る 野党、拙速審議に反発 政治資金規制は持ち越し 衆院比例３１減法成立 表層深層",
+    "source": "福井新聞社",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPSmJRemVPQThxYXMxN2lsbExUR0FuZ3czTEVodjhFM0FmU0tzVEpZQjNXVjJqLXZzWWZ1NnVkWWhIUzJxaHFDWVJIZmY3WURvMk5YbUxlR05KM0dFaXc?oc=5",
+    "published": "2026-12-24 05:00",
+    "japanese_summary": "政権、異論振り切る 野党、拙速審議に反発 政治資金規制は持ち越し 衆院比例３１減法成立 表層深層 福井新聞社",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPSmJRemVPQThxYXMxN2lsbExUR0FuZ3czTEVodjhFM0FmU0tzVEpZQjNXVjJqLXZzWWZ1NnVkWWhIUzJxaHFDWVJIZmY3WURvMk5YbUxlR05KM0dFaXc?oc=5",
+    "chinese_title": "政府摆脱反对意见 反对党反对仓促审议 政治资金法规推迟 众议院颁布比例 31 削减法案 比表面更深入",
+    "chinese_summary": "政府摆脱反对意见 在野党反对仓促审议 政治拨款条例被推迟 众议院比例31削减法案颁布 深藏在表面之下 福井新闻",
+    "detailed_japanese": "福井新聞社は「政権、異論振り切る 野党、拙速審議に反発 政治資金規制は持ち越し 衆院比例３１減法成立 表層深層」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "福井新闻报道称，“政府摆脱了反对意见，反对党反对仓促审议，推迟了政治资助法规，众议院通过了《比例 31 削减法案》，但已深入表面。”请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "振り切る",
+        "reading": "ふりきる",
+        "meaning": "摆脱",
+        "pos": "动词",
+        "usage": "原形是「振り切る」，文中形式是「振り切る」。活用类型：五段-ラ行。",
+        "example": "福井新聞社は「政権、異論振り切る 野党、拙速審議に反発 政治資金規制は持ち越し 衆院比例３１減法成立 表層深層」と報じました。"
+      },
+      {
+        "word": "持ち越す",
+        "reading": "もちこし",
+        "meaning": "结转",
+        "pos": "动词",
+        "usage": "原形是「持ち越す」，文中形式是「持ち越し」。活用类型：五段-サ行。",
+        "example": "福井新聞社は「政権、異論振り切る 野党、拙速審議に反発 政治資金規制は持ち越し 衆院比例３１減法成立 表層深層」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "福井新聞社は「政権、異論振り切る 野党、拙速審議に反発 政治資金規制は持ち越し 衆院比例３１減法成立 表層深層」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 48.767469830416665
+  },
+  {
+    "category": "经济",
+    "title": "米国の経済政策が市場に与える影響は？",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aMGZ2RGdWYUI3VGZKZEhfTUZLZ05wcUVOdmRubUpheXZ4bUlucTBpOHBUaXNTZEhyTDNibllMMTJrMWs4Rlc1d3dRZHQxV3NvcXpMSWY3YkRDNUxNc2NtU0c3WnpFTEh2anJuZg?oc=5",
+    "published": "2026-12-24 05:00",
+    "japanese_summary": "米国の経済政策が市場に与える影響は？ 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aMGZ2RGdWYUI3VGZKZEhfTUZLZ05wcUVOdmRubUpheXZ4bUlucTBpOHBUaXNTZEhyTDNibllMMTJrMWs4Rlc1d3dRZHQxV3NvcXpMSWY3YkRDNUxNc2NtU0c3WnpFTEh2anJuZg?oc=5",
+    "chinese_title": "美国经济政策对市场有何影响？",
+    "chinese_summary": "美国经济政策对市场有何影响？日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「米国の経済政策が市場に与える影響は？」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道，“美国经济政策将对市场产生什么影响？”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "経済",
+        "reading": "けいざい",
+        "meaning": "经济",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「経済の＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「米国の経済政策が市場に与える影響は？"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "与える",
+        "reading": "あたえる",
+        "meaning": "给",
+        "pos": "动词",
+        "usage": "原形是「与える」，文中形式是「与える」。活用类型：下一段-ア行。",
+        "example": "日本経済新聞は「米国の経済政策が市場に与える影響は？"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 56.767469830416665
+  },
+  {
+    "category": "娱乐",
+    "title": "『転生したら剣でした』第3期制作決定 謎の人物を描いた記念イラスト＆CM公開",
+    "source": "毎日新聞",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xbGlEcTZ3ZkwtTUk0aGtvMzlQOExhbDFiTExUSzRhSlRubnBETlpzRElVcEpSZHMwZVNMZGRkanc1LVVfejJUWGdnZ3E2dktXV1BDTDhuQzNBeGpRZUhFVUVZOE13dkJ3?oc=5",
+    "published": "2026-12-24 00:30",
+    "japanese_summary": "『転生したら剣でした』第3期制作決定 謎の人物を描いた記念イラスト＆CM公開 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xbGlEcTZ3ZkwtTUk0aGtvMzlQOExhbDFiTExUSzRhSlRubnBETlpzRElVcEpSZHMwZVNMZGRkanc1LVVfejJUWGdnZ3E2dktXV1BDTDhuQzNBeGpRZUhFVUVZOE13dkJ3?oc=5",
+    "chinese_title": "《我转生为剑》第三季制作确定，神秘人物纪念插画及广告公开",
+    "chinese_summary": "《我转生为剑》第三季制作确定，描绘神秘人物的纪念插画和广告发布每日新闻",
+    "detailed_japanese": "毎日新聞は「『転生したら剣でした』第3期制作決定 謎の人物を描いた記念イラスト＆CM公開」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "据《每日新闻》报道，“《我转生为剑》第三季的制作已决定。纪念插画和描绘神秘人物的广告将发布。”由于我们无法从原始文章中检索到足够的文字，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "イラスト-illustration",
+        "reading": "いらすと",
+        "meaning": "插图-插图",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「イラスト-illustrationの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「『転生したら剣でした』第3期制作決定 謎の人物を描いた記念イラスト＆CM公開」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "毎日新聞は「『転生したら剣でした』第3期制作決定 謎の人物を描いた記念イラスト＆CM公開」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "転生",
+        "reading": "てんしょう",
+        "meaning": "投胎",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「転生の＋名词」构成修饰关系。",
+        "example": "毎日新聞は「『転生したら剣でした』第3期制作決定 謎の人物を描いた記念イラスト＆CM公開」と報じました。"
+      }
+    ],
+    "grammar": [],
+    "score": 54.517469830416665
+  },
+  {
+    "category": "体育",
+    "title": "サッカー日本代表は新戦力を発見できたか 森保ジャパンの２度のワールドカップを検証する",
+    "source": "webスポルティーバ",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGQyNk15cW9tY0JGUWwzNGxhV0NBQXVGMmNMa3pmNWRLREYxaHhXbWFZUVpxVkxlM3NNQTgtMGFVUTBFNVNmemg4SjJGdHJRLVFObW9KTDFmVTJ6SjFkbl9Nb2VXeTZETHNKU3YtOGh0VGJ2WThuLV9JTUdxbUhmVA?oc=5",
+    "published": "2026-12-23 09:50",
+    "japanese_summary": "サッカー日本代表は新戦力を発見できたか 森保ジャパンの２度のワールドカップを検証する webスポルティーバ",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGQyNk15cW9tY0JGUWwzNGxhV0NBQXVGMmNMa3pmNWRLREYxaHhXbWFZUVpxVkxlM3NNQTgtMGFVUTBFNVNmemg4SjJGdHJRLVFObW9KTDFmVTJ6SjFkbl9Nb2VXeTZETHNKU3YtOGh0VGJ2WThuLV9JTUdxbUhmVA?oc=5",
+    "chinese_title": "日本国家足球队是否发现了新的人才？审视日本守保两届世界杯的表现",
+    "chinese_summary": "日本国家足球队是否发现了新的人才？审视日本守保的两届世界杯 web Sportiva",
+    "detailed_japanese": "webスポルティーバは「サッカー日本代表は新戦力を発見できたか 森保ジャパンの２度のワールドカップを検証する」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "Web Sportiva 报道称，“日本国家足球队是否发现了新的人才？检查日本守安的两届世界杯。”请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "サッカー-soccer",
+        "reading": "さっかー",
+        "meaning": "足球-足球",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「サッカー-soccerの＋名词」构成修饰关系。",
+        "example": "webスポルティーバは「サッカー日本代表は新戦力を発見できたか 森保ジャパンの２度のワールドカップを検証する」と報じました。"
+      },
+      {
+        "word": "ワールド-world",
+        "reading": "わーるど",
+        "meaning": "世界-世界",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ワールド-worldの＋名词」构成修饰关系。",
+        "example": "webスポルティーバは「サッカー日本代表は新戦力を発見できたか 森保ジャパンの２度のワールドカップを検証する」と報じました。"
+      },
+      {
+        "word": "ジャパン-Japan",
+        "reading": "じゃぱん",
+        "meaning": "日本-日本",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ジャパン-Japanの＋名词」构成修饰关系。",
+        "example": "webスポルティーバは「サッカー日本代表は新戦力を発見できたか 森保ジャパンの２度のワールドカップを検証する」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "webスポルティーバは「サッカー日本代表は新戦力を発見できたか 森保ジャパンの２度のワールドカップを検証する」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "スポルティーバ",
+        "reading": "",
+        "meaning": "体育运动",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「スポルティーバの＋名词」构成修饰关系。",
+        "example": "webスポルティーバは「サッカー日本代表は新戦力を発見できたか 森保ジャパンの２度のワールドカップを検証する」と報じました。"
+      }
+    ],
+    "grammar": [],
+    "score": 44.18413649708333
+  },
+  {
+    "category": "社会",
+    "title": "朝市 目指せ来訪１００万人…能登地震３年",
+    "source": "読売新聞",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mazJqX1F3SGhOYm9iVUFuLUFYODhkcnJkTVRkUGJmcXBNb2dzVmc5cUg3NGFieEVvbElOYnNqb0tTYjNMQmxYNUZrU2sxN1pidGRnY0NOY3ZnTzZ1dm9mbnVWc1FmUQ?oc=5",
+    "published": "2026-12-24 05:00",
+    "japanese_summary": "朝市 目指せ来訪１００万人…能登地震３年 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mazJqX1F3SGhOYm9iVUFuLUFYODhkcnJkTVRkUGJmcXBNb2dzVmc5cUg3NGFieEVvbElOYnNqb0tTYjNMQmxYNUZrU2sxN1pidGRnY0NOY3ZnTzZ1dm9mbnVWc1FmUQ?oc=5",
+    "chinese_title": "早市的目标是吸引 100 万游客......能登地震 3 年后",
+    "chinese_summary": "早市瞄准100万游客...能登地震3年后 读卖新闻",
+    "detailed_japanese": "読売新聞は「朝市 目指せ来訪１００万人…能登地震３年」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "《读卖新闻》报道称，“能登地震发生三年后，早市的目标是吸引 100 万游客。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "読み売り",
+        "reading": "よみうり",
+        "meaning": "读卖",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「読み売りの＋名词」构成修饰关系。",
+        "example": "読売新聞は「朝市 目指せ来訪１００万人…能登地震３年」と報じました。"
+      },
+      {
+        "word": "目指す",
+        "reading": "めざせ",
+        "meaning": "目的",
+        "pos": "动词",
+        "usage": "原形是「目指す」，文中形式是「目指せ」。活用类型：五段-サ行。",
+        "example": "読売新聞は「朝市 目指せ来訪１００万人…能登地震３年」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "読売新聞は「朝市 目指せ来訪１００万人…能登地震３年」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 54.767469830416665
+  },
+  {
+    "category": "数码科技",
+    "title": "AI・半導体がけん引、信越でも大型投資 脱炭素にも商機",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43ZkFmeEpWQWh4Y25vbjNaUkktSkxvSnNpR09tVGx3eHZnLWZROXZGSm15N29IcEpLeHdJY0VrakNCdC1BNllXQm1ZeDNXLVVJNm9JX0ZPNWVwOEVkVG05Q0pIeEpBS2xVaW1McA?oc=5",
+    "published": "2026-12-24 05:00",
+    "japanese_summary": "AI・半導体がけん引、信越でも大型投資 脱炭素にも商機 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43ZkFmeEpWQWh4Y25vbjNaUkktSkxvSnNpR09tVGx3eHZnLWZROXZGSm15N29IcEpLeHdJY0VrakNCdC1BNllXQm1ZeDNXLVVJNm9JX0ZPNWVwOEVkVG05Q0pIeEpBS2xVaW1McA?oc=5",
+    "chinese_title": "AI、半导体驱动，信越大规模投资及脱碳商机",
+    "chinese_summary": "AI、半导体驱动，信越大规模投资，脱碳商机 日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「AI・半導体がけん引、信越でも大型投資 脱炭素にも商機」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“人工智能和半导体将成为推动力，信越也将进行大规模投资，为脱碳创造商机。”由于我们无法从原始文章中检索到足够的文字，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「AI・半導体がけん引、信越でも大型投資 脱炭素にも商機」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "詳細",
+        "reading": "しょうさい",
+        "meaning": "细节",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「詳細の＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "脱炭",
+        "reading": "だったん",
+        "meaning": "脱碳",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「脱炭の＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「AI・半導体がけん引、信越でも大型投資 脱炭素にも商機」と報じました。"
+      }
+    ],
+    "grammar": [],
+    "score": 63.767469830416665
+  },
+  {
+    "category": "军事",
+    "title": "中国空母「遼寧」が最長記録２か月超の遠洋訓練、西太平洋で武器使用も「作戦遂行能力を大きく向上させた」",
+    "source": "読売新聞",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jdVZfak5VUEI2YnEwTlRSUjJPTWFnNDcxWG5qUHNmRDZDQXNqR3g5bXJ5RE5rMENiT3lYMklVX2Z6S0ZZMnIxMzRTRU9wNTVESWJhNnFMMlhybi1tczcyMHpn?oc=5",
+    "published": "2026-12-22 21:05",
+    "japanese_summary": "中国空母「遼寧」が最長記録２か月超の遠洋訓練、西太平洋で武器使用も「作戦遂行能力を大きく向上させた」 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jdVZfak5VUEI2YnEwTlRSUjJPTWFnNDcxWG5qUHNmRDZDQXNqR3g5bXJ5RE5rMENiT3lYMklVX2Z6S0ZZMnIxMzRTRU9wNTVESWJhNnFMMlhybi1tczcyMHpn?oc=5",
+    "chinese_title": "中国航母辽宁舰进行两个多月远程深海训练，在西太平洋使用武器“作战能力显着提升”",
+    "chinese_summary": "中国航母辽宁舰进行两个多月远距离深海训练，在西太平洋使用武器，“作战能力大幅提升” 读卖新闻",
+    "detailed_japanese": "読売新聞は「中国空母「遼寧」が最長記録２か月超の遠洋訓練、西太平洋で武器使用も「作戦遂行能力を大きく向上させた」」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "《读卖新闻》报道称，“中国航母辽宁号在西太平洋进行了两个多月的有记录以来最长的远程训练，并使用了武器，“显着提高了作战能力。”由于我们无法从原文中检索到足够的文字，请检查来源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "タイヘイ-外国",
+        "reading": "たいへい",
+        "meaning": "太平外国语",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「タイヘイ-外国の＋名词」构成修饰关系。",
+        "example": "読売新聞は「中国空母「遼寧」が最長記録２か月超の遠洋訓練、西太平洋で武器使用も「作戦遂行能力を大きく向上させた」」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "読み売り",
+        "reading": "よみうり",
+        "meaning": "读卖",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「読み売りの＋名词」构成修饰关系。",
+        "example": "読売新聞は「中国空母「遼寧」が最長記録２か月超の遠洋訓練、西太平洋で武器使用も「作戦遂行能力を大きく向上させた」」と報じました。"
+      },
+      {
+        "word": "大きい",
+        "reading": "おおきく",
+        "meaning": "大的",
+        "pos": "形容词",
+        "usage": "原形是「大きい」，可按语境变为过去式、否定式或副词形式。",
+        "example": "読売新聞は「中国空母「遼寧」が最長記録２か月超の遠洋訓練、西太平洋で武器使用も「作戦遂行能力を大きく向上させた」」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "読売新聞は「中国空母「遼寧」が最長記録２か月超の遠洋訓練、西太平洋で武器使用も「作戦遂行能力を大きく向上させた」」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 31.809136497083333
+  }
+]
