@@ -1,0 +1,529 @@
+[
+  {
+    "category": "新闻",
+    "title": "チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnSGc5SFh0TEl4UkFDaUR2bVdGempHSS0ySWhtdzhMTHk1aEd6Q1hYbGlzWWlhMnAyUXFUX1ZxX3VxTGJtSkkxejl1V0JRQy1VeU1ick1haDhibm15NmNaLUxBcHp5cmE1SXJzVg?oc=5",
+    "published": "2026-12-27 02:00",
+    "japanese_summary": "チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnSGc5SFh0TEl4UkFDaUR2bVdGempHSS0ySWhtdzhMTHk1aEd6Q1hYbGlzWWlhMnAyUXFUX1ZxX3VxTGJtSkkxejl1V0JRQy1VeU1ick1haDhibm15NmNaLUxBcHp5cmE1SXJzVg?oc=5",
+    "chinese_title": "Team Mirai 使用 AI 转录在“国民议会突发新闻”中快速发布审议结果",
+    "chinese_summary": "Team Mirai 使用 AI 转录在国民议会超级突发新闻日本经济新闻中快速发布审议结果",
+    "detailed_japanese": "日本経済新聞は「チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“Team Mirai 使用人工智能转录在《国会突发新闻》中快速发布审议结果。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "チーム-team",
+        "reading": "ちーむ",
+        "meaning": "团队-团队",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「チーム-teamの＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開」と報じました。"
+      },
+      {
+        "word": "起こし",
+        "reading": "おこし",
+        "meaning": "醒来",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「起こしの＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 64.85432513972222
+  },
+  {
+    "category": "政治",
+    "title": "高市首相の政権運営 衝突いとわず、危うさも ＜２０２６政治検証（１）＞",
+    "source": "山陰中央新報デジタル",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Mdk4zbGxCb0o5Qnk3elgxSlRvV0l0am1jbXZiUXMzUmxPWHY1cnNuTVp2Y2lUVHFTRjE2bGFLOVlUSTE3S1pvRnI3SDQ0bHFwTEpJZm5meFA0QWc?oc=5",
+    "published": "2026-12-27 04:00",
+    "japanese_summary": "高市首相の政権運営 衝突いとわず、危うさも ＜２０２６政治検証（１）＞ 山陰中央新報デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Mdk4zbGxCb0o5Qnk3elgxSlRvV0l0am1jbXZiUXMzUmxPWHY1cnNuTVp2Y2lUVHFTRjE2bGFLOVlUSTE3S1pvRnI3SDQ0bHFwTEpJZm5meFA0QWc?oc=5",
+    "chinese_title": "（在线翻译暂时不可用，请稍后重新生成。）",
+    "chinese_summary": "（在线翻译暂时不可用，请稍后重新生成。）",
+    "detailed_japanese": "山陰中央新報デジタルは「高市首相の政権運営 衝突いとわず、危うさも ＜２０２６政治検証（１）＞」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "山阴中央新报数码报道称，“高市首相的政府很容易发生冲突，甚至危险的<2026年政治考试(1)>。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "デジタル-digital",
+        "reading": "でじたる",
+        "meaning": "数字-数字",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「デジタル-digitalの＋名词」构成修饰关系。",
+        "example": "山陰中央新報デジタルは「高市首相の政権運営 衝突いとわず、危うさも ＜２０２６政治検証（１）＞」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "山陰中央新報デジタルは「高市首相の政権運営 衝突いとわず、危うさも ＜２０２６政治検証（１）＞」と報じました。"
+      },
+      {
+        "word": "危うい",
+        "reading": "あやう",
+        "meaning": "危险的",
+        "pos": "形容词",
+        "usage": "原形是「危うい」，可按语境变为过去式、否定式或副词形式。",
+        "example": "山陰中央新報デジタルは「高市首相の政権運営 衝突いとわず、危うさも ＜２０２６政治検証（１）＞」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 39.85432513972222
+  },
+  {
+    "category": "经济",
+    "title": "今週のクロスワード 静物画・静物写真のこと",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82V1VNd2psN2I4YTZrckR2bW00SVQxME1Mc0VIR2ppWDJkcUNPS3E5WGpkcGwtU3lSaHBtSnFlNWZFZlFrWExkYzRsaHNpeGNiNF9vd0tPTXlXcG5INXp0XzRVQnk1Q3R2andKMw?oc=5",
+    "published": "2026-12-27 02:30",
+    "japanese_summary": "今週のクロスワード 静物画・静物写真のこと 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82V1VNd2psN2I4YTZrckR2bW00SVQxME1Mc0VIR2ppWDJkcUNPS3E5WGpkcGwtU3lSaHBtSnFlNWZFZlFrWExkYzRsaHNpeGNiNF9vd0tPTXlXcG5INXp0XzRVQnk1Q3R2andKMw?oc=5",
+    "chinese_title": "本周的填字游戏：静物/静物摄影",
+    "chinese_summary": "本周填字游戏：静物绘画/静物摄影 日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「今週のクロスワード 静物画・静物写真のこと」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道，“本周的填字游戏是关于静物绘画和静物摄影。”请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "クロスワード-crossword",
+        "reading": "くろすわーど",
+        "meaning": "填字游戏-填字游戏",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「クロスワード-crosswordの＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「今週のクロスワード 静物画・静物写真のこと」と報じました。"
+      },
+      {
+        "word": "静物",
+        "reading": "せいぶつ",
+        "meaning": "静物",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「静物の＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「今週のクロスワード 静物画・静物写真のこと」と報じました。"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「今週のクロスワード 静物画・静物写真のこと」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 49.10432513972222
+  },
+  {
+    "category": "娱乐",
+    "title": "Snow Man、ドームツアー最終公演の一部生配信を決定 1・11には新曲「PUSH！」配信リリース（オリコン）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PV2VHUVFPbDNUTVZzRHZ0NTQxT3p6UklzSkdXSkdCRmhXQzVRVVEtM2dhVnFDbW5Wa05OZHZiTWZhZ3M1ZXRpOFNsVG94bWg5ck9sb3hXQjhuU1RZUUpxMVVBZGxyUU92MGVnSzczWmdwTGtsbUxfRTdGQi1MTW8?oc=5",
+    "published": "2026-12-27 04:01",
+    "japanese_summary": "Snow Man、ドームツアー最終公演の一部生配信を決定 1・11には新曲「PUSH！」配信リリース（オリコン） Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PV2VHUVFPbDNUTVZzRHZ0NTQxT3p6UklzSkdXSkdCRmhXQzVRVVEtM2dhVnFDbW5Wa05OZHZiTWZhZ3M1ZXRpOFNsVG94bWg5ck9sb3hXQjhuU1RZUUpxMVVBZGxyUU92MGVnSzczWmdwTGtsbUxfRTdGQi1MTW8?oc=5",
+    "chinese_title": "雪人决定直播圆顶巡演最后一场表演的一部分。新歌《PUSH！》将于1月11日发售（Oricon）",
+    "chinese_summary": "雪人决定直播圆顶巡演最后一场表演的一部分。新歌《PUSH！》将于1月11日（Oricon）Yahoo! 发售消息",
+    "detailed_japanese": "Yahoo!ニュースは「Snow Man、ドームツアー最終公演の一部生配信を決定 1・11には新曲「PUSH！」配信リリース（オリコン）」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "雅虎！新闻报道称，“雪人决定直播他的圆顶巡演最后一场表演的一部分。他的新歌《PUSH!》将于 1 月 11 日发行（Oricon）。由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "リリース-release",
+        "reading": "りりーす",
+        "meaning": "释放-释放",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リリース-releaseの＋名词」构成修饰关系。",
+        "example": "」配信リリース（オリコン）」と報じました。"
+      },
+      {
+        "word": "ニュース-news",
+        "reading": "にゅーす",
+        "meaning": "新闻新闻",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ニュース-newsの＋名词」构成修饰关系。",
+        "example": "Yahoo!ニュースは「Snow Man、ドームツアー最終公演の一部生配信を決定 1・11には新曲「PUSH！"
+      },
+      {
+        "word": "配信",
+        "reading": "はいしん",
+        "meaning": "送货",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「配信の＋名词」构成修饰关系。",
+        "example": "Yahoo!ニュースは「Snow Man、ドームツアー最終公演の一部生配信を決定 1・11には新曲「PUSH！"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "ドーム-dome",
+        "reading": "どーむ",
+        "meaning": "圆顶-圆顶",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ドーム-domeの＋名词」构成修饰关系。",
+        "example": "Yahoo!ニュースは「Snow Man、ドームツアー最終公演の一部生配信を決定 1・11には新曲「PUSH！"
+      },
+      {
+        "word": "ツアー-tour",
+        "reading": "つあー",
+        "meaning": "游览游览",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ツアー-tourの＋名词」构成修饰关系。",
+        "example": "Yahoo!ニュースは「Snow Man、ドームツアー最終公演の一部生配信を決定 1・11には新曲「PUSH！"
+      }
+    ],
+    "grammar": [],
+    "score": 41.86265847305556
+  },
+  {
+    "category": "体育",
+    "title": "「日本の超有望株に試練」「期待外れ」W杯落選の22歳日本代表DF、“まさかの現状”に韓国メディアも驚き「過酷な冬を過ごすことになる」",
+    "source": "サッカーダイジェストWeb",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42S1NsVkdVUFVrd3FWOHlYRTBYUVdHVWVySzN1cHpvdXhXRGFQcDBMdXBEN0dhRmlsemtBU2xQZGFna1F6TTE0Z2xaaUQ5bC1ibWphdElKVUhBQWF1MDBMSERjY9IBc0FVX3lxTE0tblRic1hGRjNob1cyakpEOWtzOXBIVHRsQ1RCcWh2LVJfWkYwMTdaWXE1QjNzSVNDc2puNGpWdERzc25wRTMtTFlKTm9OYlN4djF4Q1R4bzhHdTBETEI5bXoyY3FMc3hpSWxNZmxURWJFVzg?oc=5",
+    "published": "2026-12-27 02:00",
+    "japanese_summary": "「日本の超有望株に試練」「期待外れ」W杯落選の22歳日本代表DF、“まさかの現状”に韓国メディアも驚き「過酷な冬を過ごすことになる」 サッカーダイジェストWeb",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42S1NsVkdVUFVrd3FWOHlYRTBYUVdHVWVySzN1cHpvdXhXRGFQcDBMdXBEN0dhRmlsemtBU2xQZGFna1F6TTE0Z2xaaUQ5bC1ibWphdElKVUhBQWF1MDBMSERjY9IBc0FVX3lxTE0tblRic1hGRjNob1cyakpEOWtzOXBIVHRsQ1RCcWh2LVJfWkYwMTdaWXE1QjNzSVNDc2puNGpWdERzc25wRTMtTFlKTm9OYlN4djF4Q1R4bzhHdTBETEI5bXoyY3FMc3hpSWxNZmxURWJFVzg?oc=5",
+    "chinese_title": "“对日本顶级前景的考验”“令人失望的期望”这位被世界杯拒绝的22岁日本国家队后卫，连韩国媒体都对“出乎意料的现状”感到惊讶，“他将度过一个艰难的冬天”。",
+    "chinese_summary": "“对日本顶级前景的考验”“令人失望的期望”22岁日本国家队后卫被世界杯拒绝，连韩国媒体都对“出乎意料的现状”感到惊讶“他将度过一个艰难的冬天”足球文摘网",
+    "detailed_japanese": "サッカーダイジェストWebは「「日本の超有望株に試練」「期待外れ」W杯落選の22歳日本代表DF、“まさかの現状”に韓国メディアも驚き「過酷な冬を過ごすことになる」」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "《足球文摘网》报道称，“对日本顶级前景的考验”“令人失望的期望”这位没有入选世界杯的 22 岁日本国家队后卫对“出乎意料的现状”感到惊讶，并表示，“他将度过一个艰难的冬天。”请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "ダイジェスト-digest",
+        "reading": "だいじぇすと",
+        "meaning": "消化-消化",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ダイジェスト-digestの＋名词」构成修饰关系。",
+        "example": "サッカーダイジェストWebは「「日本の超有望株に試練」「期待外れ」W杯落選の22歳日本代表DF、“まさかの現状”に韓国メディアも驚き「過酷な"
+      },
+      {
+        "word": "サッカー-soccer",
+        "reading": "さっかー",
+        "meaning": "足球-足球",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「サッカー-soccerの＋名词」构成修饰关系。",
+        "example": "サッカーダイジェストWebは「「日本の超有望株に試練」「期待外れ」W杯落選の22歳日本代表DF、“まさかの現状”に韓国メディアも驚き「過酷な"
+      },
+      {
+        "word": "メディア-media",
+        "reading": "めでぃあ",
+        "meaning": "媒体-媒体",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「メディア-mediaの＋名词」构成修饰关系。",
+        "example": "サッカーダイジェストWebは「「日本の超有望株に試練」「期待外れ」W杯落選の22歳日本代表DF、“まさかの現状”に韓国メディアも驚き「過酷な"
+      },
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "過ごす",
+        "reading": "すごす",
+        "meaning": "花费",
+        "pos": "动词",
+        "usage": "原形是「過ごす」，文中形式是「過ごす」。活用类型：五段-サ行。",
+        "example": "サッカーダイジェストWebは「「日本の超有望株に試練」「期待外れ」W杯落選の22歳日本代表DF、“まさかの現状”に韓国メディアも驚き「過酷な"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "サッカーダイジェストWebは「「日本の超有望株に試練」「期待外れ」W杯落選の22歳日本代表DF、“まさかの現状”に韓国メディアも驚き「過酷な"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "ことになる",
+        "label": "结果・决定",
+        "explanation": "表示由外部情况形成的结果或决定，并非说话人主动决定。",
+        "example": "来月から新しい制度が始まることになりました。"
+      }
+    ],
+    "score": 45.85432513972222
+  },
+  {
+    "category": "社会",
+    "title": "災害時物資輸送、東村山市が協定 ヤマト運輸と ／東京",
+    "source": "毎日新聞",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CLXRsNE50YW8xMjZGUVpNd0pCNndiMUJDNUZ3YWEyejBQTEZxS3JoVVBSNEJwUmpERzVJMmdaSmhScTdfMzhEd1RPRVBBV2JVU0N2XzQ4dzBYVmJHc29pQ2FGNDR6d2ZB?oc=5",
+    "published": "2026-12-27 02:00",
+    "japanese_summary": "災害時物資輸送、東村山市が協定 ヤマト運輸と ／東京 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CLXRsNE50YW8xMjZGUVpNd0pCNndiMUJDNUZ3YWEyejBQTEZxS3JoVVBSNEJwUmpERzVJMmdaSmhScTdfMzhEd1RPRVBBV2JVU0N2XzQ4dzBYVmJHc29pQ2FGNDR6d2ZB?oc=5",
+    "chinese_title": "东村山市与大和运输公司签署灾害期间物资运输协议 / 东京",
+    "chinese_summary": "东村山市与大和运输公司签署灾害期间物资运输协议 / 东京每日新闻",
+    "detailed_japanese": "毎日新聞は「災害時物資輸送、東村山市が協定 ヤマト運輸と ／東京」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "《每日新闻》报道称，“东村山市与大和运输/东京签署了灾害期间物资运输协议。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "ヒガシムラヤマ",
+        "reading": "ひがしむらやま",
+        "meaning": "东村山",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「ヒガシムラヤマの＋名词」构成修饰关系。",
+        "example": "毎日新聞は「災害時物資輸送、東村山市が協定 ヤマト運輸と ／東京」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "毎日新聞は「災害時物資輸送、東村山市が協定 ヤマト運輸と ／東京」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "運輸",
+        "reading": "うんゆ",
+        "meaning": "运输",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「運輸の＋名词」构成修饰关系。",
+        "example": "毎日新聞は「災害時物資輸送、東村山市が協定 ヤマト運輸と ／東京」と報じました。"
+      }
+    ],
+    "grammar": [],
+    "score": 53.85432513972222
+  },
+  {
+    "category": "数码科技",
+    "title": "チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnSGc5SFh0TEl4UkFDaUR2bVdGempHSS0ySWhtdzhMTHk1aEd6Q1hYbGlzWWlhMnAyUXFUX1ZxX3VxTGJtSkkxejl1V0JRQy1VeU1ick1haDhibm15NmNaLUxBcHp5cmE1SXJzVg?oc=5",
+    "published": "2026-12-27 02:00",
+    "japanese_summary": "チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnSGc5SFh0TEl4UkFDaUR2bVdGempHSS0ySWhtdzhMTHk1aEd6Q1hYbGlzWWlhMnAyUXFUX1ZxX3VxTGJtSkkxejl1V0JRQy1VeU1ick1haDhibm15NmNaLUxBcHp5cmE1SXJzVg?oc=5",
+    "chinese_title": "Team Mirai 使用 AI 转录在“国民议会突发新闻”中快速发布审议结果",
+    "chinese_summary": "Team Mirai 使用 AI 转录在国民议会超级突发新闻日本经济新闻中快速发布审议结果",
+    "detailed_japanese": "日本経済新聞は「チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“Team Mirai 使用人工智能转录在《国会突发新闻》中快速发布审议结果。”由于我们无法从原始文章中检索到足够的文本，请检查源链接以获取更多信息。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "チーム-team",
+        "reading": "ちーむ",
+        "meaning": "团队-团队",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「チーム-teamの＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開」と報じました。"
+      },
+      {
+        "word": "起こし",
+        "reading": "おこし",
+        "meaning": "醒来",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「起こしの＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開」と報じました。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      }
+    ],
+    "grammar": [],
+    "score": 64.85432513972222
+  },
+  {
+    "category": "军事",
+    "title": "NATO、防衛装備品を日本と共同調達 新条約の締結打診",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45RlFPRzQxdHRSVHdLZkRyN0I1bEs1eGt5VGhfZzRPVDZ2cm00R2hXeEVkenk3Qjk4WmdCSUFseGduTC1xU1Brd0Z5dm5uNEx6UHBOMmVuRmVYQVVRSURfRFlJVFhSbzRNOW1SZg?oc=5",
+    "published": "2026-12-26 16:00",
+    "japanese_summary": "NATO、防衛装備品を日本と共同調達 新条約の締結打診 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45RlFPRzQxdHRSVHdLZkRyN0I1bEs1eGt5VGhfZzRPVDZ2cm00R2hXeEVkenk3Qjk4WmdCSUFseGduTC1xU1Brd0Z5dm5uNEx6UHBOMmVuRmVYQVVRSURfRFlJVFhSbzRNOW1SZg?oc=5",
+    "chinese_title": "北约将与日本联合采购国防装备并寻求缔结新条约",
+    "chinese_summary": "北约寻求与日本联合采购国防装备以缔结新条约 日本经济新闻",
+    "detailed_japanese": "日本経済新聞は「NATO、防衛装備品を日本と共同調達 新条約の締結打診」と報じました。元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。",
+    "detailed_chinese": "日本经济新闻报道称，“北约已与日本接洽，商讨签署一项新条约，共同采购国防装备。”请检查源链接以获取更多信息，因为我们无法从原始文章中检索到足够的文本。",
+    "vocabulary": [
+      {
+        "word": "リンク-rink",
+        "reading": "りんく",
+        "meaning": "链接-链接",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「リンク-rinkの＋名词」构成修饰关系。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうじ",
+        "meaning": "报告",
+        "pos": "动词",
+        "usage": "原形是「報ずる」，文中形式是「報じ」。活用类型：サ行変格。",
+        "example": "日本経済新聞は「NATO、防衛装備品を日本と共同調達 新条約の締結打診」と報じました。"
+      },
+      {
+        "word": "出来る",
+        "reading": "でき",
+        "meaning": "我能做到",
+        "pos": "动词",
+        "usage": "原形是「出来る」，文中形式是「でき」。活用类型：上一段-カ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "下さる",
+        "reading": "ください",
+        "meaning": "把它给我",
+        "pos": "动词",
+        "usage": "原形是「下さる」，文中形式是「ください」。活用类型：五段-ラ行。",
+        "example": "元記事から十分な本文を取得できなかったため、詳細は出典リンクで確認してください。"
+      },
+      {
+        "word": "防衛",
+        "reading": "ぼうえい",
+        "meaning": "防御",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「防衛の＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「NATO、防衛装備品を日本と共同調達 新条約の締結打診」と報じました。"
+      },
+      {
+        "word": "調達",
+        "reading": "ちょうたつ",
+        "meaning": "采购",
+        "pos": "名词",
+        "usage": "本文中作为名词使用；可以用「調達の＋名词」构成修饰关系。",
+        "example": "日本経済新聞は「NATO、防衛装備品を日本と共同調達 新条約の締結打診」と報じました。"
+      }
+    ],
+    "grammar": [],
+    "score": 43.85432513972222
+  }
+]
